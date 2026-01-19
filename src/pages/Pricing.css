@@ -1,0 +1,164 @@
+.pricing-page {
+  min-height: 100vh;
+}
+
+.pricing-section {
+  padding: 80px 0;
+  background: linear-gradient(to bottom, #f5f5f5, #ffffff);
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.pricing-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-top: 4px solid #ddd;
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing-card.highlighted {
+  border-top-color: #0066cc;
+  transform: scale(1.05);
+  box-shadow: 0 8px 30px rgba(0, 102, 204, 0.2);
+}
+
+.pricing-icon {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.pricing-card h3 {
+  font-size: 24px;
+  color: #1a1a1a;
+  margin: 0 0 20px 0;
+  font-weight: 600;
+}
+
+.pricing-amount {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.price {
+  font-size: 42px;
+  font-weight: 700;
+  color: #0066cc;
+}
+
+.period {
+  font-size: 14px;
+  color: #666;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px 0;
+  flex: 1;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.features-list li {
+  color: #666;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkmark {
+  color: #0066cc;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.pricing-card .btn {
+  width: 100%;
+  margin-top: auto;
+}
+
+.pricing-faq {
+  padding: 80px 0;
+  background: white;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.faq-item {
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 8px;
+  border-left: 4px solid #0066cc;
+}
+
+.faq-item h4 {
+  color: #1a1a1a;
+  margin: 0 0 15px 0;
+  font-size: 16px;
+}
+
+.faq-item p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.pricing-cta {
+  background: linear-gradient(135deg, #0066cc 0%, #004499 100%);
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.pricing-cta h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.pricing-cta p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+  .pricing-section {
+    padding: 50px 0;
+  }
+
+  .pricing-card.highlighted {
+    transform: scale(1);
+  }
+
+  .pricing-grid {
+    gap: 20px;
+  }
+
+  .price {
+    font-size: 32px;
+  }
+
+  .pricing-cta h2 {
+    font-size: 1.8rem;
+  }
+}

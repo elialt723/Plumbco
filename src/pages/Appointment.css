@@ -1,0 +1,138 @@
+.appointment-page {
+  min-height: 100vh;
+}
+
+.appointment-hero {
+  background: linear-gradient(135deg, #0066cc 0%, #004499 100%);
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.appointment-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.appointment-hero p {
+  font-size: 1.1rem;
+}
+
+.appointment-section {
+  padding: 80px 0;
+}
+
+.appointment-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.appointment-info h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.appointment-info p {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.info-card {
+  background-color: #f9f9f9;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #0066cc;
+}
+
+.info-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #0066cc;
+}
+
+.info-card p {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
+
+.appointment-form-wrapper {
+  background-color: #f5f5f5;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.success-message {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.appointment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.appointment-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease;
+}
+
+.appointment-form input:focus,
+.appointment-form select:focus,
+.appointment-form textarea:focus {
+  outline: none;
+  border-color: #0066cc;
+  box-shadow: 0 0 5px rgba(0, 102, 204, 0.3);
+}
+
+.appointment-form .btn {
+  width: 100%;
+  padding: 14px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .appointment-section {
+    padding: 50px 0;
+  }
+
+  .appointment-wrapper {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .appointment-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .appointment-info h2 {
+    font-size: 1.5rem;
+  }
+
+  .appointment-form-wrapper {
+    padding: 20px;
+  }
+}

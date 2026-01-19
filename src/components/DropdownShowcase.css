@@ -1,0 +1,276 @@
+/* Showcase Styles */
+.dropdown-showcase {
+  width: 100%;
+}
+
+.style-showcase {
+  padding: 60px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.style-showcase:last-child {
+  border-bottom: none;
+}
+
+.showcase-header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.showcase-header h2 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.style-description {
+  font-size: 1rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.style-demo {
+  background-color: #f9f9f9;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.style-title {
+  text-align: center;
+  color: #0066cc;
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* ===== STYLE 1: Grid with Hover ===== */
+.services-grid-style-1 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.service-card-style-1 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.service-card-style-1:hover {
+  transform: translateY(-8px);
+  border-color: #0066cc;
+  box-shadow: 0 15px 30px rgba(0, 102, 204, 0.2);
+  background: linear-gradient(135deg, #f0f5ff 0%, #fff 100%);
+}
+
+.card-icon-1 {
+  font-size: 2.5rem;
+  min-width: 50px;
+  text-align: center;
+}
+
+.card-content-1 h4 {
+  margin: 0 0 5px 0;
+  color: #222;
+  font-weight: 600;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background-color: #e8f1ff;
+  color: #0066cc;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* ===== STYLE 2: Dual Column ===== */
+.services-dual-column-style-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.column-style-2 {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.column-header {
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 3px solid #0066cc;
+}
+
+.column-header h3 {
+  color: #0066cc;
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.services-list-2 {
+  list-style: none;
+  padding: 0;
+}
+
+.service-item-2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+}
+
+.service-item-2:hover {
+  background-color: #f0f5ff;
+  padding-left: 25px;
+  border-left: 4px solid #0066cc;
+}
+
+.item-icon {
+  font-size: 1.5rem;
+}
+
+.item-name {
+  flex: 1;
+  color: #333;
+  font-weight: 500;
+}
+
+.item-arrow {
+  color: #0066cc;
+  opacity: 0;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+.service-item-2:hover .item-arrow {
+  opacity: 1;
+}
+
+/* ===== STYLE 3: Vertical List ===== */
+.services-vertical-style-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.service-item-style-3 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background-color: white;
+  border-bottom: 1px solid #e8e8e8;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.service-item-style-3:last-child {
+  border-bottom: none;
+}
+
+.service-item-style-3:hover {
+  background-color: #f0f5ff;
+  padding-left: 30px;
+  border-left: 5px solid #0066cc;
+}
+
+.icon-3 {
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+}
+
+.content-3 {
+  flex: 1;
+}
+
+.name-3 {
+  margin: 0;
+  color: #222;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.cat-3 {
+  display: inline-block;
+  color: #0066cc;
+  font-size: 0.8rem;
+  margin-top: 3px;
+  font-weight: 500;
+}
+
+.arrow-3 {
+  color: #0066cc;
+  font-size: 1.5rem;
+  font-weight: bold;
+  opacity: 0;
+  transition: all 0.3s ease;
+  transform: translateX(-10px);
+}
+
+.service-item-style-3:hover .arrow-3 {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .style-demo {
+    padding: 20px;
+  }
+
+  .services-grid-style-1 {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+  }
+
+  .service-card-style-1 {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+
+  .card-icon-1 {
+    min-width: auto;
+  }
+
+  .services-dual-column-style-2 {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .column-style-2 {
+    padding: 20px;
+  }
+
+  .service-item-2 {
+    padding: 10px 12px;
+  }
+
+  .service-item-style-3 {
+    padding: 15px;
+  }
+
+  .icon-3 {
+    font-size: 1.5rem;
+  }
+}

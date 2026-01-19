@@ -1,0 +1,127 @@
+.top-bar {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 14px 0;
+  font-size: 0.875rem;
+  border-bottom: none;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.top-bar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.top-bar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.top-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.top-bar-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 400;
+  transition: color 0.3s ease;
+  letter-spacing: 0.3px;
+}
+
+.top-bar-item:hover {
+  color: #999999;
+}
+
+.top-bar-item .phone-icon {
+  font-size: 0.9rem;
+  margin-right: 3px;
+}
+
+.language-selector {
+  position: relative;
+  margin-left: 0;
+}
+
+.language-btn {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 400;
+  padding: 0;
+  transition: color 0.3s ease;
+}
+
+.language-btn:hover {
+  color: #999999;
+}
+
+.language-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: #262626;
+  border: 1px solid #404040;
+  border-radius: 4px;
+  min-width: 120px;
+  margin-top: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  z-index: 1001;
+}
+
+.language-option {
+  padding: 10px 15px;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-size: 0.875rem;
+}
+
+.language-option:hover {
+  background-color: #0066cc;
+}
+
+.language-option:first-child {
+  border-radius: 4px 4px 0 0;
+}
+
+.language-option:last-child {
+  border-radius: 0 0 4px 4px;
+}
+
+@media (max-width: 768px) {
+  .top-bar {
+    padding: 12px 0;
+    font-size: 0.8rem;
+  }
+
+  .top-bar-content {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .top-bar-left,
+  .top-bar-right {
+    justify-content: center;
+    width: 100%;
+  }
+}
